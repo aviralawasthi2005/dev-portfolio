@@ -44,7 +44,7 @@ export const portfolioData = {
     title: "Aviral Awasthi — Backend & Full-Stack Developer",
     description:
       "Backend-leaning full-stack developer building APIs and web apps that hold up in production. Based in Kanpur, India.",
-    url: "https://aviralawasthi.vercel.app",
+    url: "https://dev-portfolio-seven-bay.vercel.app",
     monogram: "AA",
   },
   nav: [
